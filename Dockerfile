@@ -40,8 +40,8 @@ ENV CHROME_EXECUTABLE_PATH=/usr/bin/google-chrome-stable
 
 WORKDIR /app
 
-COPY package.json ./
-RUN npm install
+COPY package.json package-lock.json ./
+RUN npm ci
 
 COPY redeem.js ./
 COPY crontab /etc/cron.d/nytimes-cron
