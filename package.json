@@ -25,6 +25,7 @@
   "overrides": {
     "basic-ftp": ">=6.2.1",
     "zod": ">=4.6.6",
-    "ip-address": ">=10.1.1"
+    "ip-address": ">=10.1.1",
+    "@puppeteer/browsers": "^3.3.1"
   }
 }
